@@ -1,0 +1,6 @@
+{
+  "name": "মাহফিল খুঁজি",
+  "description": "বাংলাদেশের শীতকালীন ওয়াজ মাহফিল খোঁজা, শেয়ার করা এবং তথ্য পরিচালনার সম্পূর্ণ বাংলা ওয়েব অ্যাপ্লিকেশন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
